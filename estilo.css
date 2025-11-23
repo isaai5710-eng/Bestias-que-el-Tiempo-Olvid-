@@ -1,0 +1,119 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    padding: 10px;
+    background: #F4F2EB; /* Fondo: Arena/Beige claro */
+    margin: 0; 
+}
+
+p {
+    text-align: justify;
+    color: #2C252D; /* Marrón muy oscuro para legibilidad */
+}
+
+/* Header / Título Principal */
+.header {
+    padding: 30px;
+    text-align: center;
+    background: #3D2C2E; /* Fondo: Marrón Pizarra/Oscuro */
+    color: #FFFFFF; /* Texto: Blanco */
+}
+
+.header h1 {
+    font-size: 50px;
+    margin: 0;
+}
+
+/* Style the navigation bar (nav tag) */
+nav {
+    overflow: hidden;
+    background-color: #54624D; /* Fondo: Verde Musgo/Oliva */
+}
+
+/* Style the nav links (Para los enlaces de la izquierda) */
+nav a {
+    float: left;
+    display: block;
+    color: #FFFFFF; /* Blanco puro para que resalte */
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+}
+
+/* Change color on hover */
+nav a:hover {
+    background-color: #3D2C2E; /* Fondo se vuelve Marrón Pizarra */
+    color: #F4F2EB; /* Texto se vuelve Arena/Beige */
+}
+
+/* Mueve el enlace con la clase 'right-link' al extremo derecho y lo ajusta */
+.right-link {
+    float: right; /* CLAVE 1: Envía el enlace a la derecha */
+    /* CLAVE 2: Este margen lo separa del borde para la alineación visual */
+    margin-right: 20px; 
+}
+
+/* ✔️ Centrar imágenes y ajustarlas */
+img {
+    display: block;
+    margin: 0 auto;
+    max-width: 100%; /* Ajuste para que se adapte mejor a la tarjeta */
+    height: auto;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+/* --- REGLAS DE MAQUETACIÓN PARA COLUMNAS (75% / 25%) --- */
+
+.leftcolumn {
+    float: left;
+    width: 75%;
+}
+
+.rightcolumn {
+    float: left;
+    width: 25%;
+    background-color: #F4F2EB; 
+    padding-left: 20px;
+}
+
+/* Add a card effect for articles and sidebar sections */
+.card {
+    background-color: white;
+    padding: 20px;
+    margin-top: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 5px;
+}
+
+/* Clear floats after the columns */
+.row:after {
+    content: "";
+    display: table;
+    clear: both;
+}
+
+/* Footer */
+.footer {
+    padding: 20px;
+    text-align: center;
+    background: #3D2C2E; /* Usa el color del encabezado */
+    color: #FFFFFF; /* Texto blanco */
+    margin-top: 20px;
+}
+
+.footer p {
+    color: #FFFFFF;
+    margin: 0;
+}
+
+/* Responsive layout - stacks columns on small screens */
+@media screen and (max-width: 800px) {
+    .leftcolumn, .rightcolumn {
+        width: 100%;
+        padding: 0;
+    }
+}
